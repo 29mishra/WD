@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Responsive Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background-color: #f4f4f4;
+        }
+
+        .main-box{
+            background-color: white;
+            padding: 30px;
+            margin-top: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .card{
+            margin-top: 20px;
+        }
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="main-box text-center">
+
+            <h1 class="text-primary">Bootstrap Responsive Web Page</h1>
+            <p class="lead">
+                Example of Bootstrap Grid System and Components
+            </p>
+
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark rounded mb-4">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">MySite</a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menu">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Home</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Grid System -->
+            <div class="row">
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="Other files\image.jpg" class="card-img-top" alt="Image">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Tiger</h5>
+                            <p class="card-text">
+                                This is Bootstrap card component.
+                            </p>
+                            <button class="btn btn-primary">
+                                Read More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="Other files\lion.webp" class="card-img-top" alt="Image">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Lion</h5>
+                            <p class="card-text">
+                                Responsive layout using grid system.
+                            </p>
+                            <button class="btn btn-success">
+                                View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="Other files\Panther.jpg" class="card-img-top" alt="Image">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Black Panther</h5>
+                            <p class="card-text">
+                                Bootstrap makes web design easier.
+                            </p>
+                            <button class="btn btn-danger">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

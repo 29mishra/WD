@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested Table Example</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container{
+            width: 70%;
+            margin: auto;
+            margin-top: 40px;
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        img{
+            border-radius: 10px;
+        }
+
+        a{
+            text-decoration: none;
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Web Development Practical</h1>
+
+        <!-- Image -->
+        <img src="Other files\image.jpg"
+             alt="Tiger Image"
+             width="300">
+
+        <p>
+            Visit
+            <a href="https://www.google.com" target="_blank">
+                Google
+            </a>
+        </p>
+
+        <!-- Main Table -->
+        <table>
+
+            <tr>
+                <th>Name</th>
+                <th>Details</th>
+            </tr>
+
+            <tr>
+                <td>Student</td>
+
+                <td>
+
+                    <!-- Nested Table -->
+                    <table>
+
+                        <tr>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                        </tr>
+
+                        <tr>
+                            <td>HTML</td>
+                            <td>90</td>
+                        </tr>
+
+                        <tr>
+                            <td>CSS</td>
+                            <td>85</td>
+                        </tr>
+
+                    </table>
+
+                </td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>

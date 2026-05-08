@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .container{
+            width: 350px;
+            margin: 100px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        input{
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button{
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .error{
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Form Validation</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <br>
+
+        <input type="text" id="email" placeholder="Enter Email">
+        <br>
+
+        <input type="password" id="password" placeholder="Enter Password">
+        <br>
+
+        <p id="msg" class="error"></p>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+<script>
+
+function validateForm()
+{
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    let msg = document.getElementById("msg");
+
+    if(name == "" || email == "" || password == "")
+    {
+        msg.innerHTML = "All fields are required";
+        return false;
+    }
+
+    let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+    if(!email.match(emailPattern))
+    {
+        msg.innerHTML = "Enter valid email";
+        return false;
+    }
+
+    if(password.length < 6)
+    {
+        msg.innerHTML = "Password must be at least 6 characters";
+        return false;
+    }
+
+    alert("Form Submitted Successfully");
+    return true;
+}
+
+</script>
+
+</body>
+</html>
